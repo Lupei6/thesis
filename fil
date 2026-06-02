@@ -1,0 +1,2 @@
+mkdir -p ~/.agents/skills
+git clone https://github.com/fakerqwq/social-science-paper-writing-skill.git ~/.agents/skills/social-science-paper-writing
